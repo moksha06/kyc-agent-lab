@@ -1,0 +1,6 @@
+.env
+data/raw/
+__pycache__/
+.pytest_cache/
+output/approval_queue.json
+.DS_Store
